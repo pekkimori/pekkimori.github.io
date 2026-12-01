@@ -3,7 +3,7 @@ author: Rafael Mori
 pubDatetime: 2026-03-27T12:00:00Z
 title: Magnum Opus
 commentDiscussion: 5
-featured: true
+featured: false
 draft: false
 language: en
 tags:

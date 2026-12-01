@@ -2,7 +2,7 @@
 author: Rafael Mori
 pubDatetime: 2026-10-25T00:00:00-03:00
 title: A letter to my sister 10 years in the future
-featured: false
+featured: true
 draft: false
 language: en
 timezone: America/Argentina/Buenos_Aires

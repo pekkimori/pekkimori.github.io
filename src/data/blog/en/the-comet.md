@@ -2,7 +2,7 @@
 author: Rafael Mori
 pubDatetime: 2026-10-12T00:00:00-03:00
 title: The Comet
-featured: false
+featured: true
 draft: false
 language: en
 timezone: America/Argentina/Buenos_Aires
